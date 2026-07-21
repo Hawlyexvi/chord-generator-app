@@ -1,0 +1,31 @@
+appId: com.megaplan.chordgenerator
+productName: MegaPlan Chord Generator
+directories:
+  output: dist-electron
+files:
+  - dist/**/*
+  - package.json
+extraResources:
+  - from: src/python
+    to: python
+    filter:
+      - "**/*"
+      - "!**/__pycache__"
+      - "!**/*.log"
+      - "!settings.json"
+  - from: venv
+    to: venv
+    filter:
+      - "Scripts/**/*"
+      - "Lib/site-packages/**/*"
+      - "bin/**/*"
+      - "lib/**/*"
+  - from: ffmpeg-8.1.2
+    to: ffmpeg-8.1.2
+win:
+  target: nsis
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  runAfterFinish: true

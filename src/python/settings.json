@@ -1,0 +1,10 @@
+{
+  "default_instrument": "guitar",
+  "default_tuning": "standard",
+  "default_style": "pop",
+  "default_mood": "happy",
+  "default_language": "vi",
+  "theme": "dark",
+  "openai_api_key": "",
+  "use_local_llm": false
+}

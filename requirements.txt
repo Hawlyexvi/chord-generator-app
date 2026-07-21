@@ -1,0 +1,30 @@
+# Python Backend Dependencies
+# MegaPlan — Chord Generator App
+# Install: pip install -r requirements.txt
+
+# ── Audio Processing ──────────────────────────────────
+librosa>=0.10.0
+numpy>=1.24.0
+scipy>=1.10.0
+soundfile>=0.12.1
+
+# ── Machine Learning ──────────────────────────────────
+# tensorflow>=2.13.0   # Uncomment if using TF model
+# torch>=2.0.0         # Uncomment if using PyTorch
+audio-separator>=0.17.0
+onnxruntime>=1.16.0
+
+# ── Music Theory ─────────────────────────────────────
+music21>=9.1.0
+
+# ── AI / LLM ─────────────────────────────────────────
+openai>=1.30.0
+
+# ── HTTP Server (optional, for REST API mode) ────────
+# flask>=3.0.0
+# fastapi>=0.110.0
+# uvicorn>=0.29.0
+
+# ── Utilities ────────────────────────────────────────
+python-dotenv>=1.0.0
+typing-extensions>=4.9.0
